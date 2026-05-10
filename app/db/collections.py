@@ -1,0 +1,7 @@
+USERS = "users"
+DOCUMENTS = "documents"
+ASSETS = "assets"
+CHUNKS = "chunks"
+QUERY_TRACES = "query_traces"
+FEEDBACK = "feedback"
+INGESTION_JOBS = "ingestion_jobs"

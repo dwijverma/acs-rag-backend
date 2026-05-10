@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+pydantic-settings
+motor
+pymongo
+python-docx
+sentence-transformers
+rank-bm25
+flashrank
+openai
+Pillow
+pypdf
